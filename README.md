@@ -1,0 +1,2 @@
+# d-nya
+dünyayı sevmiyorum
